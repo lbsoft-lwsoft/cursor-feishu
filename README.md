@@ -91,7 +91,7 @@ Daemon ──┬── 主用户私聊 Agent（使用配置的工作目录）
 
 ```bash
 # 1. 添加 tap
-brew tap lk-eternal/tap
+brew tap -eternal/tap
 
 # 2. 安装
 brew install --cask feishu-cursor-bridge
@@ -112,7 +112,7 @@ brew update && brew upgrade --cask feishu-cursor-bridge
 
 ```bash
 brew uninstall --cask feishu-cursor-bridge
-brew untap lk-eternal/tap   # 可选，移除 tap 源
+brew untap -eternal/tap   # 可选，移除 tap 源
 ```
 
 ##### FAQ
@@ -123,8 +123,8 @@ brew untap lk-eternal/tap   # 可选，移除 tap 源
 
 ```bash
 # 方法 1：强制刷新 tap 后重装
-brew untap lk-eternal/tap
-brew tap lk-eternal/tap
+brew untap -eternal/tap
+brew tap -eternal/tap
 brew upgrade --cask feishu-cursor-bridge
 
 # 方法 2：直接强制重装
@@ -137,15 +137,15 @@ brew reinstall --cask feishu-cursor-bridge
 
 ```bash
 # 删除损坏的 tap 并重新添加
-brew untap lk-eternal/tap
-brew tap lk-eternal/tap
+brew untap -eternal/tap
+brew tap -eternal/tap
 ```
 
 如果 `untap` 报错 `Refusing to untap because it contains installed casks`，加上 `--force`：
 
 ```bash
-brew untap --force lk-eternal/tap
-brew tap lk-eternal/tap
+brew untap --force -eternal/tap
+brew tap -eternal/tap
 brew upgrade --cask feishu-cursor-bridge
 ```
 
